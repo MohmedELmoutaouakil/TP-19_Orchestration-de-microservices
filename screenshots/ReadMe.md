@@ -1,0 +1,5 @@
+![Capture d'écran 2025-11-30 002105.png](Capture%20d%27%C3%A9cran%202025-11-30%20002105.png)
+![Capture d'écran 2025-11-30 194327.png](Capture%20d%27%C3%A9cran%202025-11-30%20194327.png)
+![Capture d’écran 2025-11-30 195250.png](Capture%20d%E2%80%99%C3%A9cran%202025-11-30%20195250.png)
+![client getway dynamique.png](client%20getway%20dynamique.png)
+![clients via getway.png](clients%20via%20getway.png)
